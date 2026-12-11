@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harjutus10</title>
+</head>
+<body>
+
+    <h2>ÕPILASE REGISTREERIMISVORM</h2>
+
+    <form action="#" method="get">
+
+        <fieldset>
+            <legend>Isikuandmed</legend>
+
+            <p>
+                <label for="eesnimi">Eesnimi</label><br>
+                <input type="text" id="eesnimi" name="eesnimi"
+                       maxlength="30" placeholder="nt Mario" required>
+                <br>(kuni 30 märki; nõutud; placeholder: nt Mario)
+            </p>
+
+            <p>
+                <label for="perenimi">Perenimi</label><br>
+                <input type="text" id="perenimi" name="perenimi"
+                       maxlength="30" placeholder="nt Metshein" required>
+                <br>(kuni 30 märki; nõutud; placeholder: nt Metshein)
+            </p>
+
+            <p>
+                <label for="sunnipaev">Sünnikuupäev</label><br>
+                <input type="date" id="sunnipaev" name="sunnipaev"
+                       min="1950-01-01" max="2025-12-31"
+                       value="1980-01-01" required>
+                <br>(min 1950-01-01; max 2025-12-31; vaikimisi 1980-01-01; nõutud)
+            </p>
+
+            <p>
+                Sugu<br>
+                <input type="radio" id="naine" name="sugu" value="naine" required>
+                <label for="naine">Naine</label>
+
+                <input type="radio" id="mees" name="sugu" value="mees">
+                <label for="mees">Mees</label>
+
+                <input type="radio" id="muu" name="sugu" value="muu">
+                <label for="muu">Muu</label>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Kontakt</legend>
+
+            <p>
+                <label for="email">E-post</label><br>
+                <input type="email" id="email" name="email"
+                       maxlength="100" placeholder="nt nimi@kool.ee" required>
+                <br>(100 tähemärki; nõutud; placeholder: nt nimi@kool.ee)
+            </p>
+
+            <p>
+                <label for="telefon">Mobiiltelefon</label><br>
+                <input type="tel" id="telefon" name="telefon"
+                       placeholder="+372 51234567"
+                       pattern="\+372\s?\d{7,8}" required>
+                <br>(nõutav muster / pattern: \+372\s?\d{7,8})
+            </p>
+
+            <p>
+                <label for="aadress">Aadress</label><br>
+                <textarea id="aadress" name="aadress" rows="4" cols="30"
+                          placeholder="Tänav, maja, korter"></textarea>
+            </p>
+
+            <p>
+                <label for="linn">Linn / asula</label><br>
+                <input type="text" id="linn" name="linn"
+                       maxlength="30" placeholder="nt Tallinn" required>
+                <br>(kuni 30 märki; nõutud; placeholder: nt Tallinn)
+            </p>
+
+            <p>
+                <label for="post">Postiindeks</label><br>
+                <input type="text" id="post" name="post"
+                       pattern="\d{5}" maxlength="5"
+                       placeholder="nt 10111" required>
+                <br>(täpselt 5 numbrit; muster: \d{5})
+            </p>
+
+            <p>
+                <label for="riik">Riik</label><br>
+                <input type="text" id="riik" name="riik"
+                       value="Eesti" readonly>
+                <br>(muutmatu väli)
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Muu info</legend>
+
+            <p>
+                Huvialad<br>
+                <input type="checkbox" id="joonistamine" name="huviala" value="joonistamine">
+                <label for="joonistamine">Joonistamine</label>
+
+                <input type="checkbox" id="laulmine" name="huviala" value="laulmine">
+                <label for="laulmine">Laulmine</label>
+
+                <input type="checkbox" id="tantsimine" name="huviala" value="tantsimine">
+                <label for="tantsimine">Tantsimine</label>
+            </p>
+
+            <p>
+                Kokkamine<br>
+                <input type="checkbox" id="muu" name="muu_kokkamine" value="jah">
+                <label for="muu">Muu:</label>
+                <input type="text" name="muu_tapsustus"
+                       maxlength="30" placeholder="täpsusta (kuni 30 märki)">
+            </p>
+
+            <p>
+                <label for="veeb">Isiklik veebileht</label><br>
+                <input type="url" id="veeb" name="veeb"
+                       placeholder="https://minuleht.ee"
+                       pattern="https?://.+">
+                <br>(peab algama http:// või https://)
+            </p>
+
+            <p>
+                <label for="varv">Eelistatud teemavärv (valikuline)</label><br>
+                <input type="color" id="varv" name="varv" value="#0055ff">
+            </p>
+
+            <p>
+                <label for="fail">Dokumendid (PDF või pilt)</label><br>
+                <input type="file" id="fail" name="fail"
+                       accept=".pdf,image/*">
+                <br>(lubada PDF ja pildid)
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Nõustumine</legend>
+
+            <p>
+                <input type="checkbox" id="noustumine" name="noustumine"
+                       value="jah" required>
+                <label for="noustumine">
+                    Kinnitan, et esitatud andmed on õiged ja luban nende
+                    töötlemist vastavalt kooli tingimustele.
+                </label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Saada</button>
+            <button type="reset">Tühjenda</button>
+        </p>
+
+    </form>
+
+</body>
+</html>
